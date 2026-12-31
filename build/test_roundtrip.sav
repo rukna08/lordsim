@@ -1,0 +1,47 @@
+SYXHOLD_SAVE_V1
+WORLD 2 7.2500 4 720.0255 1156 76.0000 82.0000 0 0 -1.0000 -1.0000
+CAMERA 400.0000 224.0000 2.8000 1 1 5
+AGENT 1 408.0000 200.0000 1.5700 250 1 0 2.9524 0.0000 100.0000 100.0000 9.1980 69.7864 11.3647 0.0000 0.0000 0 0 0.0000 0 0 |Standing ready|A fine day in Castle Syxhold.||bedchamber
+AGENT 2 392.0000 184.0000 3.1416 42 1 0 0.0000 0.0000 100.0000 100.0000 0.0000 55.6163 6.8574 0.0000 0.0000 16 0 0.0000 0 0 |Escorting Lord Aldric|Ever vigilant at His Lordship's side.||
+AGENT 3 440.0000 184.0000 -2.3562 40 1 0 0.0000 0.0000 100.0000 92.9383 9.2939 63.3099 10.8113 0.0000 0.0000 16 0 0.0000 0 0 |Escorting Lord Aldric|Ever vigilant at His Lordship's side.||
+AGENT 4 136.0000 1016.0000 3.1416 39 1 2 57.0564 39.1269 53.1218 36.0555 96.3886 86.9449 66.1364 4.3500 4.7500 3 0 4.8000 0 0 |Eating purchased meal|Hungry - going to buy food with my 42 Ag.||
+AGENT 5 1176.0000 856.0000 0.0000 21 0 0 85.7481 81.6744 46.9679 37.7392 82.7940 95.3005 78.7316 0.0000 0.0000 10 0 2.2000 0 0 |At Barracks Hall|Standing ready in the Barracks.||
+AGENT 6 136.0000 1016.0000 3.1416 20 1 2 50.8559 33.0429 54.2898 36.8445 96.3886 86.6718 65.0614 2.9300 3.2100 3 0 5.2000 0 0 |Eating purchased meal|Hungry - going to buy food with my 23 Ag.||
+AGENT 7 136.0000 1016.0000 3.1416 21 1 2 66.0333 48.7835 70.9097 48.1301 96.3886 82.5466 63.1861 5.7700 6.2900 3 0 4.4000 0 0 |Eating purchased meal|Hungry - going to buy food with my 24 Ag.||
+AGENT 8 136.0000 1016.0000 3.1416 20 2 2 52.5112 37.0543 60.6658 41.1678 96.3886 84.9209 66.0993 1.5100 1.6700 3 0 5.6000 0 0 |Eating purchased meal|Hungry - going to buy food with my 23 Ag.||
+AGENT 9 760.0000 1032.0000 3.1416 22 1 0 49.7081 35.3384 38.8079 26.3336 96.3886 90.3698 67.1766 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 22 Ag.||
+AGENT 10 1224.0000 766.8000 -1.5708 26 1 0 52.5095 38.9394 62.1501 36.3845 96.3886 86.7208 62.9943 0.0000 0.0000 10 0 18.0000 0 0 |On Garrison Patrol|Guarding Syxhold walls and gates.||
+AGENT 11 136.0000 1016.0000 3.1416 20 1 2 36.7804 18.7187 72.5197 49.2102 96.3886 80.2682 57.6529 0.0000 0.0000 3 0 6.0000 0 0 |Eating purchased meal|Hungry - going to buy food with my 23 Ag.||
+AGENT 12 984.0000 856.0000 3.1416 22 1 0 62.6404 51.9665 34.1039 23.1417 96.3886 91.5394 74.3395 0.0000 0.0000 10 0 18.0000 0 0 |On Garrison Patrol|Guarding Syxhold walls and gates.||
+AGENT 13 1176.0000 856.0000 3.1416 28 0 0 96.4440 95.2197 61.3760 41.9227 96.3886 89.7184 81.8662 8.5400 5.1800 10 0 3.6000 0 0 |At Barracks Hall|Standing ready in the Barracks.||
+AGENT 14 1032.0000 856.0000 3.1416 26 1 0 50.9996 36.9972 58.0027 37.9046 96.3886 86.1325 62.6360 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 26 Ag.||
+AGENT 15 1080.0000 856.0000 3.1416 23 0 0 50.7772 36.7132 47.5718 32.2803 96.3886 88.1986 65.1922 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 23 Ag.||
+AGENT 16 161.4946 1025.4946 -2.3562 30 0 0 42.2699 25.7727 56.6998 38.4746 96.3886 85.9154 63.4479 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 30 Ag.||
+AGENT 17 1102.8000 856.0000 3.1416 29 1 0 53.7835 40.5791 69.9145 39.7667 96.3886 85.4461 61.7448 0.0000 0.0000 10 0 18.0000 0 0 |On Garrison Patrol|Guarding Syxhold walls and gates.||
+AGENT 18 186.9892 1034.9893 -2.3562 23 1 0 44.6759 28.8675 38.0239 25.8016 96.3886 90.5729 69.4403 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 23 Ag.||
+AGENT 19 1134.8000 856.0000 3.1416 24 1 0 53.1766 39.7979 38.6679 26.2386 96.3886 90.4258 68.7844 0.0000 0.0000 10 0 18.0000 0 0 |On Garrison Patrol|Guarding Syxhold walls and gates.||
+AGENT 20 1160.0000 856.0000 3.1416 22 1 0 61.5414 46.7790 58.1818 39.4857 96.3886 85.6352 62.5189 2.9300 3.2100 3 0 4.7000 0 0 |Eating carried food|Eating bread from my pack.||
+AGENT 21 206.8000 1032.0000 3.1416 23 1 0 41.4194 24.6809 54.9078 37.2586 96.3886 86.3286 63.0234 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 23 Ag.||
+AGENT 22 254.8000 1032.0000 3.1416 29 1 0 38.3991 20.7990 46.5918 31.6153 96.3886 88.4438 63.4111 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 29 Ag.||
+AGENT 23 929.4946 801.4946 -2.3562 22 0 0 96.4440 95.4276 66.2479 45.2286 96.3886 88.4998 80.6880 8.5400 5.1800 10 0 18.0000 0 0 |On Garrison Patrol|Guarding Syxhold walls and gates.||
+AGENT 24 1288.0000 136.0000 0.0000 74 1 0 95.9102 94.7423 77.3356 52.7277 95.5595 78.6547 75.8785 12.2000 9.7000 2 4 4.2000 86 0 |Pissing at latrine|Need to piss - off to the privy.||
+AGENT 25 1000.0000 360.0000 3.1416 47 1 0 91.9114 87.1116 79.6157 57.1426 92.2750 82.5966 74.7183 2.7500 0.0000 8 0 5.6000 0 0 |Cooking at Kitchen Hearth|Roasting meats and baking loaves.||
+AGENT 26 1144.0000 360.0000 3.1416 54 1 0 77.1204 70.5848 71.7479 54.5549 91.9128 84.7185 69.3675 0.0000 0.0000 8 0 12.2000 0 0 |Cooking at Kitchen Hearth|Roasting meats and baking loaves.||
+AGENT 27 413.6000 1048.0000 3.1416 55 1 0 45.2936 29.6671 71.2759 39.1777 96.3886 78.1174 57.8399 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 55 Ag.|roast & wine|
+AGENT 28 477.6000 1048.0000 3.1416 60 0 0 34.7461 16.1063 48.8038 33.1163 96.3886 83.5268 57.0853 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 60 Ag.||
+AGENT 29 523.5549 1012.4451 2.3562 46 1 0 38.3026 20.6772 48.5798 32.9643 96.3886 83.4509 58.7377 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 46 Ag.||
+AGENT 30 879.2000 888.0000 3.1416 64 1 0 47.1531 32.0574 58.8278 39.9187 95.1571 79.2964 59.8247 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 64 Ag.||
+AGENT 31 136.0000 1016.0000 3.1416 36 1 0 36.3422 18.1578 57.2598 38.8546 96.3886 77.7177 60.5866 0.0000 0.0000 11 0 1.1000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 36 Ag.||
+AGENT 32 664.0000 904.0000 3.1416 52 1 0 81.4883 76.2001 3.4160 61.9460 95.5032 98.0132 80.7237 0.0000 0.0000 8 0 15.4000 0 0 |Tending Butcher's Roast Stall (4 Ag)|Selling provisions for silver coins.||
+AGENT 33 136.0000 1016.0000 3.1416 127 0 0 90.1921 87.3912 40.0520 33.0459 84.5140 94.2339 93.5807 0.0000 0.0000 8 0 15.0000 0 0 |Tending Tavern Ale Bar (3 Ag)|Selling provisions for silver coins.||
+AGENT 34 136.0000 1016.0000 3.1416 42 1 0 44.0992 28.1294 37.6599 25.5546 96.3886 90.6570 69.9706 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 42 Ag.||
+AGENT 35 161.7775 1025.7775 -2.3562 42 0 0 37.0800 19.1064 59.9198 40.6597 96.3886 82.5883 59.8963 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 42 Ag.||
+AGENT 36 191.2000 1032.0000 3.1416 48 0 0 42.7790 26.4321 76.5042 45.7580 96.3886 79.6484 58.5081 0.0000 0.0000 2 11 2.5000 179 0 |Buying food at Tavern Ale Bar (3 Ag)|Hungry - going to buy food with my 48 Ag.||
+OCC 86 24
+OCC 179 30
+LOG |Day 2 00:00|Day 2 dawns. Shire taxes collected (+226 Ag).
+LOG |Day 1 17:00|Evening Payroll: Steward paid 320 Ag in daily wages to the 20 soldiers, 2 bodyguards, and staff.
+LOG |Day 1 12:03|Lord Aldric skipped Morning Court; Steward Oswald gently dismissed waiting petitioners.
+LOG |Day 1 09:00|Morning Royal Court convened in Great Throne Hall! Sit on the Throne to rule (optional).
+LOG |Day 1 07:15|Summoned Tessa Holloway to bring roast & wine directly to Lord Aldric.
+LOG |Day 1 07:15|Dawn breaks over Castle Syxhold. Your 2 bodyguards stand ready and 20 soldiers stir in the Barracks Hall.
